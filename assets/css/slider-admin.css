@@ -1,0 +1,556 @@
+/**
+ * Slider Management Admin Styles
+ * Modern, responsive design for the Slider Management admin page
+ */
+
+/* ============================================
+   BASE LAYOUT
+   ============================================ */
+
+.eh-slider-management-wrap {
+    max-width: 1200px;
+    padding: 20px;
+}
+
+.eh-slider-management-wrap h1 {
+    font-size: 28px;
+    font-weight: 600;
+    color: #1d2327;
+    margin-bottom: 10px;
+    padding-bottom: 15px;
+    border-bottom: 2px solid #2271b1;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.eh-slider-management-wrap h1::before {
+    content: '\f233';
+    font-family: 'dashicons';
+    font-size: 32px;
+    color: #2271b1;
+}
+
+.eh-slider-intro {
+    background: linear-gradient(135deg, #f0f6fc 0%, #e7f0f7 100%);
+    border-left: 4px solid #2271b1;
+    border-radius: 0 8px 8px 0;
+    padding: 18px 24px;
+    margin-bottom: 30px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.eh-slider-intro p {
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.7;
+    color: #3c434a;
+}
+
+/* ============================================
+   ACTION BUTTONS
+   ============================================ */
+
+.eh-slider-actions {
+    display: flex;
+    gap: 12px;
+    margin: 25px 0;
+    flex-wrap: wrap;
+}
+
+.eh-slider-actions .button {
+    padding: 12px 24px;
+    height: auto;
+    font-size: 14px;
+    font-weight: 500;
+    border-radius: 8px;
+    transition: all 0.2s ease;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.eh-slider-actions .button::before {
+    font-family: 'dashicons';
+    font-size: 18px;
+}
+
+.eh-slider-actions .button-primary::before {
+    content: '\f132';
+}
+
+.eh-slider-actions .button-secondary::before {
+    content: '\f333';
+}
+
+.eh-slider-actions .button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.eh-slider-actions .button-primary {
+    background: linear-gradient(135deg, #2271b1 0%, #135e96 100%);
+    border: none;
+    box-shadow: 0 4px 12px rgba(34, 113, 177, 0.3);
+}
+
+.eh-slider-actions .button-primary:hover {
+    background: linear-gradient(135deg, #135e96 0%, #0a4b78 100%);
+    box-shadow: 0 6px 16px rgba(34, 113, 177, 0.4);
+}
+
+/* ============================================
+   STATS CARDS
+   ============================================ */
+
+.eh-slider-stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.eh-stat-box {
+    background: #fff;
+    border: 1px solid #c3c4c7;
+    border-radius: 12px;
+    padding: 24px 20px;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.eh-stat-box::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+    background: linear-gradient(90deg, #2271b1, #4f94d4);
+}
+
+.eh-stat-box:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+}
+
+.eh-stat-box .stat-number {
+    display: block;
+    font-size: 42px;
+    font-weight: 700;
+    color: #1d2327;
+    margin-bottom: 8px;
+    line-height: 1;
+}
+
+.eh-stat-box .stat-label {
+    display: block;
+    font-size: 13px;
+    color: #646970;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-weight: 500;
+}
+
+/* ============================================
+   INFO SECTIONS
+   ============================================ */
+
+.eh-slider-info {
+    background: #fff;
+    border: 1px solid #c3c4c7;
+    border-radius: 12px;
+    padding: 28px;
+    margin-top: 30px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+}
+
+.eh-slider-info h3 {
+    margin: -28px -28px 24px -28px;
+    padding: 18px 28px;
+    border-bottom: 1px solid #dcdcde;
+    border-radius: 12px 12px 0 0;
+    font-size: 16px;
+    font-weight: 600;
+    color: #1d2327;
+    background: #f6f7f7;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.eh-slider-info h3::before {
+    content: '\f163';
+    font-family: 'dashicons';
+    font-size: 20px;
+    color: #2271b1;
+}
+
+/* ============================================
+   TABLE STYLING
+   ============================================ */
+
+.eh-slider-info .wp-list-table {
+    border: 1px solid #c3c4c7;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+}
+
+.eh-slider-info .wp-list-table thead th {
+    background: #f6f7f7;
+    padding: 14px 16px;
+    font-weight: 600;
+    color: #1d2327;
+    border-bottom: 2px solid #c3c4c7;
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.eh-slider-info .wp-list-table tbody td {
+    padding: 14px 16px;
+    vertical-align: middle;
+    border-bottom: 1px solid #f0f0f1;
+}
+
+.eh-slider-info .wp-list-table tbody tr:hover {
+    background: #f6f7f7;
+}
+
+.eh-slider-info .wp-list-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+/* Link styling in table */
+.eh-slider-info td a {
+    color: #2271b1;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.eh-slider-info td a:hover {
+    text-decoration: underline;
+    color: #135e96;
+}
+
+.eh-slider-info td a[target="_blank"]::after {
+    content: '\f504';
+    font-family: 'dashicons';
+    font-size: 12px;
+    margin-left: 4px;
+    opacity: 0.7;
+}
+
+/* Action buttons in table */
+.eh-slider-info td .button-small {
+    padding: 6px 14px;
+    line-height: 1.4;
+    min-height: 32px;
+    font-size: 12px;
+    border-radius: 4px;
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.eh-slider-info td .button-small::before {
+    font-family: 'dashicons';
+    font-size: 14px;
+}
+
+.eh-slider-info td .button-small[href*="edit"]::before {
+    content: '\f464';
+}
+
+.eh-slider-info td .button-small[href*="http"]::before {
+    content: '\f103';
+}
+
+/* Empty state */
+.eh-slider-info .empty-state {
+    text-align: center;
+    padding: 50px 30px;
+    color: #646970;
+}
+
+.eh-slider-info .empty-state::before {
+    content: '\f233';
+    font-family: 'dashicons';
+    font-size: 64px;
+    color: #c3c4c7;
+    display: block;
+    margin-bottom: 20px;
+}
+
+.eh-slider-info .empty-state p {
+    font-size: 15px;
+    margin: 0;
+}
+
+/* ============================================
+   QUICK TIPS SECTION
+   ============================================ */
+
+.eh-slider-tips {
+    background: linear-gradient(135deg, #fcf9e8 0%, #f9f5d9 100%);
+    border: 1px solid #dba617;
+    border-radius: 12px;
+    padding: 24px;
+    margin-top: 25px;
+}
+
+.eh-slider-tips h4 {
+    margin: 0 0 16px 0;
+    font-size: 15px;
+    font-weight: 600;
+    color: #946c08;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.eh-slider-tips h4::before {
+    content: '\f339';
+    font-family: 'dashicons';
+    font-size: 18px;
+}
+
+.eh-slider-tips ul {
+    margin: 0;
+    padding-left: 20px;
+    color: #7a5806;
+}
+
+.eh-slider-tips li {
+    margin-bottom: 8px;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.eh-slider-tips li:last-child {
+    margin-bottom: 0;
+}
+
+/* ============================================
+   NOTIFICATIONS
+   ============================================ */
+
+.eh-notice {
+    padding: 16px 20px;
+    border-radius: 8px;
+    margin-bottom: 25px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 14px;
+}
+
+.eh-notice::before {
+    font-family: 'dashicons';
+    font-size: 20px;
+}
+
+.eh-notice-success {
+    background: #edfaef;
+    border: 1px solid #00a32a;
+    color: #00a32a;
+}
+
+.eh-notice-success::before {
+    content: '\f147';
+}
+
+.eh-notice-info {
+    background: #f0f6fc;
+    border: 1px solid #2271b1;
+    color: #2271b1;
+}
+
+.eh-notice-info::before {
+    content: '\f348';
+}
+
+/* ============================================
+   RESPONSIVE DESIGN
+   ============================================ */
+
+@media screen and (max-width: 782px) {
+    .eh-slider-management-wrap {
+        padding: 15px;
+    }
+    
+    .eh-slider-management-wrap h1 {
+        font-size: 22px;
+        flex-wrap: wrap;
+    }
+    
+    .eh-slider-management-wrap h1::before {
+        font-size: 26px;
+    }
+    
+    .eh-slider-intro {
+        padding: 14px 18px;
+    }
+    
+    .eh-slider-actions {
+        flex-direction: column;
+    }
+    
+    .eh-slider-actions .button {
+        width: 100%;
+        justify-content: center;
+        text-align: center;
+    }
+    
+    .eh-slider-stats {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+    
+    .eh-stat-box {
+        padding: 18px;
+    }
+    
+    .eh-stat-box .stat-number {
+        font-size: 32px;
+    }
+    
+    .eh-slider-info {
+        padding: 20px;
+        margin-top: 25px;
+    }
+    
+    .eh-slider-info h3 {
+        margin: -20px -20px 18px -20px;
+        padding: 14px 20px;
+    }
+    
+    /* Make table responsive */
+    .eh-slider-info .wp-list-table {
+        display: block;
+        width: 100%;
+    }
+    
+    .eh-slider-info .wp-list-table thead {
+        display: none;
+    }
+    
+    .eh-slider-info .wp-list-table tbody,
+    .eh-slider-info .wp-list-table tr,
+    .eh-slider-info .wp-list-table td {
+        display: block;
+        width: 100%;
+    }
+    
+    .eh-slider-info .wp-list-table tr {
+        margin-bottom: 15px;
+        border: 1px solid #c3c4c7;
+        border-radius: 8px;
+        overflow: hidden;
+        background: #fff;
+        box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+    }
+    
+    .eh-slider-info .wp-list-table td {
+        padding: 12px 16px;
+        border-bottom: 1px solid #f0f0f1;
+        position: relative;
+        padding-left: 40%;
+        text-align: right;
+    }
+    
+    .eh-slider-info .wp-list-table td:last-child {
+        border-bottom: none;
+    }
+    
+    .eh-slider-info .wp-list-table td::before {
+        content: attr(data-label);
+        position: absolute;
+        left: 16px;
+        font-weight: 600;
+        color: #1d2327;
+        text-transform: uppercase;
+        font-size: 12px;
+        letter-spacing: 0.5px;
+    }
+    
+    .eh-slider-info td .button-small {
+        width: 100%;
+        justify-content: center;
+        margin-bottom: 5px;
+    }
+    
+    .eh-slider-tips {
+        padding: 18px;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .eh-slider-management-wrap {
+        padding: 10px;
+    }
+    
+    .eh-slider-management-wrap h1 {
+        font-size: 18px;
+        flex-direction: column;
+        text-align: center;
+        gap: 8px;
+    }
+    
+    .eh-slider-intro {
+        padding: 12px 14px;
+    }
+    
+    .eh-stat-box .stat-number {
+        font-size: 28px;
+    }
+    
+    .eh-slider-info {
+        padding: 15px;
+    }
+    
+    .eh-slider-info h3 {
+        margin: -15px -15px 15px -15px;
+        padding: 12px 15px;
+        font-size: 14px;
+    }
+    
+    .eh-slider-info .wp-list-table td {
+        padding-left: 35%;
+        font-size: 13px;
+    }
+    
+    .eh-slider-tips {
+        padding: 15px;
+    }
+    
+    .eh-slider-tips h4 {
+        font-size: 14px;
+    }
+}
+
+/* ============================================
+   ACCESSIBILITY
+   ============================================ */
+
+.eh-slider-management-wrap *:focus {
+    outline: 2px solid #2271b1;
+    outline-offset: 2px;
+}
+
+.eh-slider-management-wrap .button:focus {
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(34, 113, 177, 0.3);
+}
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+    .eh-slider-actions .button,
+    .eh-stat-box {
+        transition: none;
+    }
+}

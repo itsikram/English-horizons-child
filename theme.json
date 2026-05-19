@@ -1,0 +1,22 @@
+{
+	"settings": {
+		"typography": {
+			"fontFamilies": [
+				{
+					"fontFamily": "segoe-ui",
+					"slug": "segoe-ui",
+					"fontFace": [
+						{
+							"fontFamily": "segoe-ui",
+							"fontStretch": "",
+							"fontStyle": "normal",
+							"fontWeight": "400",
+							"src": "https://englishhorizons.co.uk/wp-content/uploads/useanyfont/5131Segoe-UI.woff2"
+						}
+					],
+					"isUAF": true
+				}
+			]
+		}
+	}
+}
